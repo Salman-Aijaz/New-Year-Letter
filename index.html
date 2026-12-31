@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f9e5e7"><meta name="description" content="A tiny New Year surprise, sealed with a heart.">
+<title>A Little Letter for You · 2027</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="decor" aria-hidden="true"><span>♡</span><span>♥</span><span>✧</span><span>♡</span><span>♥</span><span>♡</span><span>✧</span><span>♥</span></div>
+<header><a class="brand" href="./"><span class="brand-heart">♡</span> A little something</a><span class="date">DEC 31, 2026</span></header>
+<main>
+<section id="welcome" class="scene">
+  <div class="intro">
+    <div class="eyebrow"><span class="tiny-heart">♥</span> SPECIAL DELIVERY <span class="tiny-heart">♥</span></div>
+    <h1>A letter for<br><em>you.</em></h1>
+    <p>Before this year ends, there's something I wanted to tell you.</p>
+  </div>
+  <div class="envelope-wrap" id="envelopeWrap">
+    <div class="envelope" id="envelope" aria-hidden="true">
+      <div class="mail-back"></div>
+      <div class="letter-peek"><span>For you, always.</span><b>2027</b><i>♡</i></div>
+      <div class="mail-front"></div><div class="flap"></div><div class="seal">♥</div>
+    </div>
+    <div class="postmark" aria-hidden="true">SPECIAL<br>DELIVERY<br><span>♡</span></div>
+  </div>
+  <div class="actions" id="openArea">
+    <button class="primary" id="openButton">Open my letter <span>♡</span></button>
+  </div>
+  <p class="hint" id="hint" aria-live="polite">Go on, I'm sure you're curious.</p>
+</section>
+<section id="quiz" class="scene" hidden>
+  <div class="little-icon">♡</div>
+  <div class="eyebrow">ONE VERY IMPORTANT QUESTION</div>
+  <h2>Okay, be honest...</h2><p class="question">Did you miss me this year?</p>
+  <div class="quiz-actions" id="quizArea"><button class="primary" id="yes">Of course! ♡</button><button class="secondary" id="no">Not at all 🙄</button></div>
+  <p class="hint" id="quizHint" aria-live="polite">Think carefully. This is very serious business.</p>
+  <button class="text-button" id="skipQuiz">Just let me read it</button>
+</section>
+<section id="reveal" class="scene" hidden>
+  <div class="eyebrow">SEALED WITH A LITTLE LOVE</div>
+  <h2>Finally, you made it.</h2>
+  <article class="paper">
+    <div class="paper-top"><span>31 December 2026</span><span>♡</span></div>
+    <h3 id="recipient">Hey, you!</h3>
+    <div id="letter" class="letter" aria-live="off"></div>
+    <div id="signoff" class="signoff" hidden>With a little love,<br><strong>Salman ♡</strong></div>
+    <button class="text-button" id="skipTyping">Read the whole letter</button>
+  </article>
+  <button class="primary" id="celebrate" hidden>One last surprise ✨</button>
+</section>
+<section id="final" class="scene finale" hidden>
+  <div class="year"><span>Happy New Year</span><strong>2027</strong><div>♡</div></div>
+  <h2>New year, same favourite troublemaker.</h2>
+  <p>May this year bring you happiness, beautiful memories, and a million reasons to smile.</p>
+  <p class="final-note">Distance doesn't make you any less special. ♡</p>
+  <button class="primary" id="moreConfetti">Make a wish ✨</button>
+  <button class="text-button" id="restart">Read it again</button>
+</section>
+</main>
+<footer><span>Made with a little love & too much effort.</span><span>2026 → 2027</span></footer>
+<canvas id="confetti" aria-hidden="true"></canvas>
+<script src="script.js"></script>
+</body></html>
