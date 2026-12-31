@@ -3,9 +3,11 @@ const personal = {
   recipient: "Anita Marijana Josipa Bogdan",
   sender: "Salman",
   letter: [
-    "Sending you lots of love all the way from Pakistan. I hope the new year brings you happiness, beautiful memories, and plenty of reasons to smile.",
-    "Keep shining and being your wonderful self. Wishing you a bright and beautiful 2027!",
-    "Happy New Year! ♡"
+    "First of all, congratulations on finally opening this letter. I knew you wouldn't give up that easily. 😂",
+    "On a serious note, Anita, I'm really glad you're a part of my life. Thank you for supporting me. Even when we're miles apart, it's amazing how a little conversation or a random message can make an ordinary day feel special. Sending you lots of love all the way from Pakistan.",
+    "As we step into 2027, I hope you find happiness in the little things, courage for the big things, and plenty of reasons to smile. May all the dreams you've been quietly wishing for come true.",
+    "Keep being your wonderful self and keep shining. And don't worry, I'll keep irritating you all just like this, hahaha! No matter how far away we are, I'm always wishing nothing but the best for you.",
+    "Happy New Year, Anita! ♡"
   ].join("\n\n")
 };
 const $ = id => document.getElementById(id);
